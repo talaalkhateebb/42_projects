@@ -11,13 +11,6 @@ Replace::~Replace(void)
 {
 }
 
-/*
-** std::string::replace is forbidden, so the new content is rebuilt by hand:
-** find() locates the next occurrence, substr() copies the text before it, s2
-** is appended, and the search resumes AFTER the occurrence. Because the
-** result is built in a separate string, an s2 that contains s1 (replacing
-** "a" with "aa") cannot loop forever.
-*/
 std::string Replace::substitute(const std::string& content) const
 {
     std::string             result;

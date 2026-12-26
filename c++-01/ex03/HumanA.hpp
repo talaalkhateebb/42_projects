@@ -4,11 +4,6 @@
 # include <string>
 # include "Weapon.hpp"
 
-/*
-** HumanA always has a weapon and receives it at construction, so the weapon
-** can never be absent and never has to be replaced: a reference is the exact
-** tool for that. It is bound in the constructor's initialisation list.
-*/
 class HumanA
 {
     private:

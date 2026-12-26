@@ -8,11 +8,6 @@ Weapon::~Weapon(void)
 {
 }
 
-/*
-** Returning a const reference means no copy is made: the caller always sees
-** the current value of _type, which is why an attack made after setType()
-** shows the new weapon. const forbids modifying _type behind the setter.
-*/
 const std::string&  Weapon::getType(void) const
 {
     return (this->_type);

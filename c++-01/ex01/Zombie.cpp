@@ -1,11 +1,6 @@
 #include "Zombie.hpp"
 #include <iostream>
 
-/*
-** new Zombie[N] default-constructs every element and cannot forward any
-** argument, so a default constructor is mandatory here and the names are
-** set afterwards through setName().
-*/
 Zombie::Zombie(void) : _name("")
 {
 }

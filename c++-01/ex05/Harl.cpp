@@ -38,12 +38,6 @@ void    Harl::error(void)
     std::cout << "This is unacceptable! I want to speak to the manager now." << std::endl;
 }
 
-/*
-** No if/else forest: the four member functions share one signature, so one
-** pointer type describes them all and they can be held in an array. The level
-** name is looked up in a parallel array and the matching member function is
-** called through its pointer with the ->* operator.
-*/
 void    Harl::complain(std::string level)
 {
     typedef void (Harl::*HarlMethod)(void);

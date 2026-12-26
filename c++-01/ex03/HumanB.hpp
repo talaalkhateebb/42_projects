@@ -4,11 +4,6 @@
 # include <string>
 # include "Weapon.hpp"
 
-/*
-** HumanB may have no weapon at all, and can be given one later. "No weapon"
-** and "this weapon instead" are states only a pointer can express, so the
-** member is a Weapon* initialised to NULL.
-*/
 class HumanB
 {
     private:

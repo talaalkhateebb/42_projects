@@ -8,9 +8,6 @@ int	Account::_totalAmount = 0;
 int	Account::_totalNbDeposits = 0;
 int	Account::_totalNbWithdrawals = 0;
 
-/*
-** Log lines all start with "[YYYYMMDD_HHMMSS] ", as seen in the log file.
-*/
 void	Account::_displayTimestamp(void)
 {
 	std::time_t	now = std::time(NULL);

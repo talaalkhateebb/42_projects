@@ -38,10 +38,6 @@ void    Harl::error(void)
     std::cout << "This is unacceptable! I want to speak to the manager now." << std::endl << std::endl;
 }
 
-/*
-** switch only accepts an integral value, never a std::string, so the level
-** name is turned into an index first. -1 means "unknown" and lands in default.
-*/
 int     Harl::getLevel(std::string level) const
 {
     std::string levels[4] = {"DEBUG", "INFO", "WARNING", "ERROR"};
@@ -54,11 +50,6 @@ int     Harl::getLevel(std::string level) const
     return (-1);
 }
 
-/*
-** The missing break statements are deliberate. Matching a case falls through
-** into every case below it, so the requested level and all the more severe
-** ones are printed. Only the last case breaks.
-*/
 void    Harl::complain(std::string level)
 {
     switch (this->getLevel(level))

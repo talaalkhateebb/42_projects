@@ -4,10 +4,6 @@
 #include <string>
 #include <cctype>
 
-/*
-** Reads one non-empty line from stdin. Returns false when the stream dies
-** (Ctrl+D), so the caller can abort instead of looping forever.
-*/
 static bool	promptField(std::string const &label, std::string &out)
 {
 	while (true)
@@ -21,10 +17,6 @@ static bool	promptField(std::string const &label, std::string &out)
 	}
 }
 
-/*
-** Columns are 10 wide. Longer text is cut to 9 characters and the 10th
-** becomes a dot, as required by the subject.
-*/
 static std::string	truncate(std::string const &str)
 {
 	if (str.length() > 10)

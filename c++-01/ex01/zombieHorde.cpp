@@ -1,10 +1,5 @@
 #include "Zombie.hpp"
 
-/*
-** One single allocation for the whole horde: new Zombie[N] reserves one
-** contiguous block of N objects. It must therefore be released with
-** delete[], never with delete.
-*/
 Zombie* zombieHorde(int N, std::string name)
 {
     Zombie* horde;
